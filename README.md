@@ -1,0 +1,2 @@
+# wechat2md-about-latex
+可以把微信公众号上的数学文章保留Latex公式并转换成可编辑的md文件
